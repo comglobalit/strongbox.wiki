@@ -37,7 +37,7 @@ please use this instead:
     ServerAlias sb*.mysite.com
 This will preserve the domains named with the special prefixes so they still direct people to the correct pages.
 
-Why we need this: Newtons: our in-URL session IDs
+Why we need this: [Newtons: our in-URL session IDs](https://github.com/comglobalit/strongbox/wiki/Strongbox-Newtons:-in-URL-session-IDs-and-wildcard-domain)
 
 ## Link Syntax
 The links on the site, *especially* within the members, or protected, area cannot be full-qualified URLs. You must to use this:
