@@ -22,6 +22,8 @@ this will generate MD5-[salted](https://en.wikipedia.org/wiki/Salt_(cryptography
      perl -le '$r .= sprintf("%x", rand 16) for 1..8; print crypt("Super123Secure", "\$1\$". $r)'
      $1$375f993f$lWUdAP.q/PAtbN1cH5A4w1
 
+Alternatively you can add [this script](https://github.com/comglobalit/strongbox/blob/master/extra/cgi-bin/adminpass.cgi) to your /cgi-bin/ folder (don't forget to change permissions to 755) to generate the hashes via web. 
+
 ## Remarks
 * Do NOT share your admin credentials, Strongbox is designed to STOP password sharing to protect your site, every site administrator has to have its own admin username
 * For security reasons, FTP/shell access is needed to edit the admin password file.
