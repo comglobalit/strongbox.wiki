@@ -11,16 +11,16 @@ separate from other users
 
 This password file has two fields separated by the colon character:
 * username
-* hashed password, any hash supported by the [crytp() function](https://en.wikipedia.org/wiki/Crypt_(C))
+* hashed password, any hash supported by the [crytp() function](https://en.wikipedia.org/wiki/Crypt_(C)) (see: https://perldoc.perl.org/functions/crypt.html)
 
 You can generate your own password hashes by using a terminal in any environment with Perl installed (any Linux or Mac computer):
 
      perl -le '$r .= sprintf("%x", rand 16) for 1..8; print crypt("password", "\$1\$". $r)'
 
-just replace the word password for your password, example output:
+this will generate MD5-[salted](https://en.wikipedia.org/wiki/Salt_(cryptography)) hashes, just replace the word `password` for your password, example output:
 
-     $ perl -le '$r .= sprintf("%x", rand 16) for 1..8; print crypt("password", "\$1\$". $r)'
-     $1$43e9d00b$wT5Af54p2bHG6SPWEqt9Q.
+     perl -le '$r .= sprintf("%x", rand 16) for 1..8; print crypt("Super123Secure", "\$1\$". $r)'
+     $1$375f993f$lWUdAP.q/PAtbN1cH5A4w1
 
 ## Remarks
 * Do NOT share your admin credentials, Strongbox is designed to STOP password sharing to protect your site, every site administrator has to have its own admin username
