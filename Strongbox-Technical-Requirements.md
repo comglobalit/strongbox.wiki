@@ -1,7 +1,7 @@
 # Strongbox Usage and Requirements
 Strongbox have very few requirements, virtually any standard non-windows web hosting plan is compatible.
 
-The Strongbox Security Systemtm has a few system/site requirements as to how your web server is set up and how your HTML is coded. Most professional webmasters will already have their servers configured properly and their links coded correctly anyway, so normally they do not need to be adjusted at all.
+The Strongbox Security System has a few system/site requirements as to how your web server is set up and how your HTML is coded. Most professional webmasters will already have their servers configured properly and their links coded correctly anyway, so normally they do not need to be adjusted at all.
 
 ## Strongbox Requirements Checklist
 * Apache with mod_rewrite
