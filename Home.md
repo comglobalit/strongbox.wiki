@@ -1,6 +1,6 @@
 Welcome to the strongbox wiki!
 
-Strongbox Operation
+## Strongbox Operation
 When people try to login to your site, Strongbox will do one of several things, depending on several factors that Strongbox analyzes. Strongbox can:
 
 * approve the login and let them in
@@ -10,7 +10,7 @@ When people try to login to your site, Strongbox will do one of several things, 
 * Strongbox will send [notification emails](https://github.com/comglobalit/strongbox/wiki/Strongbox-Notification-Emails) to you when it notices some types of unusual activity.
 
 ## Session IDs in URL
-When you login to your site, you may notice that the members’ area URL no longer shows as <yourSite.com>/members/, but rather as something like sb9fjsa7th3o.<yourSite>.com/members/. The hostname portion of the address contains what we call a “newton”. It’s used like a cookie, but it’s not a cookie, so it’s a newton :~) The newton contains the Strongbox session ID which always starts with the letters “sb”. This is the reason you can’t use fully qualified URLs in links within your members area. If the link took them to “<yourSite>.com”, they would lose their newton and not be able to access the site. In order to access your site, the user’s session ID from the newton must be a valid ID, it must not have expired, and it must match their system fingerprint. In order to avoid having people share their session ID, Strongbox records a system fingerprint when they login which includes their OS version, browser version, whether or not they have Word or Excel installed, and other such information.
+When you login to your site, you may notice that the members’ area URL no longer shows as yourSite.com/members/, but rather as something like sb9fjsa7th3o.yourSite.com/members/. The hostname portion of the address contains what we call a “newton”. It’s used like a cookie, but it’s not a cookie, so it’s a newton :~) The newton contains the Strongbox session ID which always starts with the letters “sb”. This is the reason you can’t use fully qualified URLs in links within your members area. If the link took them to “yourSite.com”, they would lose their newton and not be able to access the site. In order to access your site, the user’s session ID from the newton must be a valid ID, it must not have expired, and it must match their system fingerprint. In order to avoid having people share their session ID, Strongbox records a system fingerprint when they login which includes their OS version, browser version, whether or not they have Word or Excel installed, and other such information.
 
 Learn more at [Newtons: in-url session IDs](https://github.com/comglobalit/strongbox/wiki/Strongbox-Newtons:-in-URL-session-IDs-and-wildcard-domain)
 
