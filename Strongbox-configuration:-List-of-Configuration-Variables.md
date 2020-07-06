@@ -4,14 +4,17 @@ The following variables can be found in `cgi-bin/sblogin/config.pl`
 ## Warnings and suggestions
 We suggest making a back up copy of the `config.pl` file before making any changes.
 We also suggest making only small changes, such as changing “3” to “4”. If you make a large change, like changing “3” to “12”, you will probably be unhappy with the results.
-This is a perl file, if it has syntax errors Strongbox won’t work, if you have shell access you may want to test syntax:
+This is a Perl file, if it has syntax errors Strongbox won’t work, if you have shell access you may want to test syntax:
+
     $ perl -c config.pl
     config.pl syntax OK
 
 ## Standard Variables
-* banned_countries:: Login attempts from these countries will fail. Please note that Country detection is not always reliable or 100% accurate.
 
-* session_time Session Time in days, default: 0.2
+### banned_countries
+Login attempts from these countries will fail. Please note that Country detection is not always reliable or 100% accurate.
+
+### session_timeSession Time in days, default: 0.2
 
 * host: Should automatically be set and should not need any change. IF it needs to be manually set for some reason, it should be set to the domain name, usually without the “www”. (Ex: “comglobalit.com”)
 
