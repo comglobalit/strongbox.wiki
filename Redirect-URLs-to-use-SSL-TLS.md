@@ -8,7 +8,7 @@
 
 Add the following lines to [`sblogin/.htaccess`](https://github.com/comglobalit/strongbox/blob/master/sblogin/.htaccess)
 
-    RewriteEngine On`
+    RewriteEngine On
     RewriteCond %{HTTPS} off
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=307]
     
